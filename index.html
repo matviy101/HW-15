@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+    <link rel="stylesheet" href="https://unpkg.com/@pnotify/core/dist/PNotify.css">
+    <link rel="stylesheet" href="https://unpkg.com/@pnotify/core/dist/BrightTheme.css">
+</head>
+<body>
+      <h1>Search App</h1>
+
+  <!-- Search Form -->
+  <form id="search-form">
+    <input type="text" id="search-input" placeholder="Search something..." />
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- Results -->
+  <div id="results"></div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/@pnotify/core/dist/PNotify.js"></script>
+ 
+
+
+    <!-- <script src="app.js"></script> -->
+     <script>
+        const form = document.getElementById("search-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const query = document.getElementById("search-input").value;
+    console.log(query);
+})
+     </script>
+</body>
+</html>
